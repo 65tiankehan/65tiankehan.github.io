@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>花季-微念 · 个人主页</title>
+    <meta
+      name="description"
+      content="花季-微念（65tiankehan）的个人主页：独立开发者的作品、技术栈与联系方式。Tengri Desk 私人影视播放器、tengri·novel 本地小说阅读器、Phoenix-DRX、ILetter。"
+    />
+    <meta name="author" content="花季-微念" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/icon.svg" />
+
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="花季-微念 · 个人主页" />
+    <meta
+      property="og:description"
+      content="00 后程序员。做自己每天会用的软件：私人影视播放器、本地小说阅读器、小工具。"
+    />
+    <meta property="og:url" content="https://65tiankehan.github.io/" />
+    <meta property="og:image" content="https://65tiankehan.github.io/assets/shots/tengri-desk-browse.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="stylesheet" href="assets/vendor/tokens.css" />
+    <link rel="stylesheet" href="assets/vendor/materials.css" />
+    <link rel="stylesheet" href="assets/vendor/typography.css" />
+    <link rel="stylesheet" href="assets/site.css" />
+
+    <script>
+      // 首帧前定主题，避免闪白/闪黑
+      (function () {
+        document.documentElement.classList.add('js');
+        try {
+          var saved = localStorage.getItem('theme');
+          if (saved === 'light' || saved === 'dark') {
+            document.documentElement.dataset.theme = saved;
+          }
+        } catch (e) {
+          /* localStorage 不可用时跟随系统 */
+        }
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "花季-微念",
+        "alternateName": "65tiankehan",
+        "url": "https://65tiankehan.github.io/",
+        "description": "00 后程序员，独立开发桌面与移动端软件。",
+        "sameAs": ["https://github.com/65tiankehan"]
+      }
+    </script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">跳到主要内容</a>
+
+    <header class="nav">
+      <div class="wrap">
+        <div class="nav__inner">
+          <a class="nav__brand" href="#top" aria-label="回到页面顶部">
+            <img class="nav__mark" src="assets/icon.svg" alt="" width="26" height="26" />
+            <span>花季-微念</span>
+          </a>
+
+          <nav class="nav__links" aria-label="页面导航">
+            <a href="#about">关于</a>
+            <a href="#projects">项目</a>
+            <a href="#stack">技术</a>
+            <a href="#links">站点</a>
+            <a class="nav__links-keep" href="https://github.com/65tiankehan" rel="me">GitHub</a>
+
+            <div class="theme" role="group" aria-label="外观">
+              <button type="button" data-theme-value="system" aria-pressed="true" title="跟随系统">
+                自动
+              </button>
+              <button type="button" data-theme-value="light" aria-pressed="false" title="浅色">
+                浅
+              </button>
+              <button type="button" data-theme-value="dark" aria-pressed="false" title="深色">
+                深
+              </button>
+            </div>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero__glow" aria-hidden="true"></div>
+        <div class="wrap hero__inner">
+          <div>
+            <p class="hero__eyebrow">
+              <span class="dot" aria-hidden="true"></span>
+              正在开发 · Tengri Desk 1.0.58
+            </p>
+
+            <h1>
+              花季-微念
+              <span class="en">独立开发者 · 写自己每天都会用的软件</span>
+            </h1>
+
+            <p class="hero__lead">
+              00 后程序员。做的都是“先解决我自己的问题”的东西：一个不依赖任何人在线服务器的私人影视播放器、
+              一个把书留在本机的小说阅读器，还有几个顺手写的小工具。能离线就离线，能本地就本地。
+            </p>
+
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#projects">
+                看看我在做什么
+                <span aria-hidden="true">→</span>
+              </a>
+              <a
+                class="btn btn--ghost"
+                href="https://github.com/65tiankehan/tengriqaghan-releases/releases"
+              >
+                下载 Tengri Desk
+              </a>
+            </div>
+          </div>
+
+          <aside class="hero__card" aria-label="概览">
+            <div class="hero__card-head">
+              <img src="assets/shots/tengri-desk-icon.svg" alt="Tengri Desk 图标" width="34" height="34" />
+              <div>
+                <strong>Tengri Desk</strong>
+                <span>私人影视播放器 · Windows 桌面</span>
+              </div>
+            </div>
+
+            <div class="hero__stats">
+              <div>
+                <b>6</b>
+                <small>种界面语言</small>
+              </div>
+              <div>
+                <b>1183</b>
+                <small>条单元测试</small>
+              </div>
+              <div>
+                <b>4</b>
+                <small>个在维护的项目</small>
+              </div>
+              <div>
+                <b>0</b>
+                <small>第三方统计脚本</small>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+      <section class="section" id="about">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <h2>关于</h2>
+            <p>三句话能说完的部分</p>
+          </div>
+
+          <div class="notes">
+            <article class="note reveal">
+              <h3>先自用，再给人用</h3>
+              <p>
+                每个项目都从“这件事我自己烦”开始。做完了先自己用几周，用不下去就改，改不动就停——
+                所以这里的项目不多，但都还在跑。
+              </p>
+            </article>
+
+            <article class="note reveal">
+              <h3>数据留在本机</h3>
+              <p>
+                播放器不联网也能播本地文件，书库存在你自己的硬盘上，聊天走局域网。
+                需要联网的地方（元数据、字幕翻译）会在设置里写清楚，并且可以关掉。
+              </p>
+            </article>
+
+            <article class="note reveal">
+              <h3>能公开的都公开</h3>
+              <p>
+                能开源的项目都放在 GitHub；没公开的部分只是因为里面混着个人配置和凭据，
+                不是因为藏了什么。发布包都带校验信息，更新走签名校验。
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <h2>项目</h2>
+            <p>四个还在维护的东西，都能直接下载或点开看</p>
+          </div>
+
+          <div class="projects">
+            <article class="card reveal">
+              <div class="card__art">
+                <img
+                  src="assets/shots/tengri-desk-browse.jpg"
+                  alt="Tengri Desk 首页截图：深色影视海报墙"
+                  width="1280"
+                  height="720"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">Tengri Desk <em>主力项目</em></h3>
+                <p class="card__desc">
+                  私人影视播放器。片源由你自己接（本地文件、WebDAV、IPTV、自建片源服务器），
+                  带 TV 大屏模式与手机遥控，本地跑 AI 超分、降噪与字幕生成。
+                </p>
+                <div class="card__tags">
+                  <span class="tag">Windows</span>
+                  <span class="tag">Electron 39</span>
+                  <span class="tag">React 19</span>
+                  <span class="tag">六语界面</span>
+                </div>
+                <div class="card__links">
+                  <a href="https://65tiankehan.github.io/tengriqaghan/">产品主页</a>
+                  <a href="https://github.com/65tiankehan/tengriqaghan-releases/releases">下载</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card reveal">
+              <div class="card__art card__art--glyph" style="--tile-a: #cb30e0; --tile-b: #6155f5">
+                <span class="card__glyph" aria-hidden="true">n</span>
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">tengri·novel</h3>
+                <p class="card__desc">
+                  本地小说阅读器。书和进度都留在本机，书架自己排，
+                  接 GPT-SoVITS 做语音朗读——通勤路上听自己那本。
+                </p>
+                <div class="card__tags">
+                  <span class="tag">Windows</span>
+                  <span class="tag">Electron</span>
+                  <span class="tag">本地 TTS</span>
+                </div>
+                <div class="card__links">
+                  <a href="https://65tiankehan.github.io/tengri-novel/">项目页</a>
+                  <a href="https://github.com/65tiankehan/tengri-novel">源码</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card reveal">
+              <div class="card__art card__art--glyph" style="--tile-a: #ff8d28; --tile-b: #ff2d55">
+                <span class="card__glyph" aria-hidden="true">P</span>
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">Phoenix-DRX</h3>
+                <p class="card__desc">
+                  单机塔科夫（SPT）的存档编辑器。改装备、改钱、改任务状态，
+                  永久免费，不开订阅、不塞广告。
+                </p>
+                <div class="card__tags">
+                  <span class="tag">Windows</span>
+                  <span class="tag">Tauri 2</span>
+                  <span class="tag">SvelteKit</span>
+                </div>
+                <div class="card__links">
+                  <a href="https://65tiankehan.github.io/Phoenix-DRX/">项目页</a>
+                  <a href="https://github.com/65tiankehan/Phoenix-DRX">源码</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card reveal">
+              <div class="card__art card__art--glyph" style="--tile-a: #34c759; --tile-b: #00c3d0">
+                <span class="card__glyph" aria-hidden="true">i</span>
+              </div>
+              <div class="card__body">
+                <h3 class="card__title">ILetter</h3>
+                <p class="card__desc">
+                  局域网里的点对点聊天。消息只在你和朋友之间走，不经过任何服务器，
+                  断网也能用（只要还在同一个网里）。
+                </p>
+                <div class="card__tags">
+                  <span class="tag">Windows</span>
+                  <span class="tag">Android</span>
+                  <span class="tag">P2P</span>
+                </div>
+                <div class="card__links">
+                  <a href="https://65tiankehan.github.io/iletter/">项目页</a>
+                  <a href="https://github.com/65tiankehan/iletter">源码</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="stack">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <h2>技术</h2>
+            <p>选型只看一件事：能不能在自己一个人手上维护住</p>
+          </div>
+
+          <div class="stack">
+            <div class="stack__group reveal">
+              <h3>桌面端</h3>
+              <ul>
+                <li>Electron</li>
+                <li>React 19</li>
+                <li>TypeScript</li>
+                <li>Vite</li>
+                <li>zustand</li>
+              </ul>
+            </div>
+
+            <div class="stack__group reveal">
+              <h3>原生壳</h3>
+              <ul>
+                <li>Tauri 2</li>
+                <li>Rust</li>
+                <li>SvelteKit</li>
+              </ul>
+            </div>
+
+            <div class="stack__group reveal">
+              <h3>移动端</h3>
+              <ul>
+                <li>React Native</li>
+                <li>Expo</li>
+              </ul>
+            </div>
+
+            <div class="stack__group reveal">
+              <h3>服务与 AI</h3>
+              <ul>
+                <li>Node.js</li>
+                <li>Hono</li>
+                <li>onnxruntime</li>
+                <li>whisper.cpp</li>
+                <li>ffmpeg</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="links">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <h2>站点索引</h2>
+            <p>所有能点开的地方，一个不落</p>
+          </div>
+
+          <nav class="links reveal" aria-label="外部链接">
+            <a href="https://github.com/65tiankehan" rel="me">
+              GitHub 主页 <span>65tiankehan</span>
+            </a>
+            <a href="https://65tiankehan.github.io/tengriqaghan/">
+              Tengri Desk <span>产品页</span>
+            </a>
+            <a href="https://github.com/65tiankehan/tengriqaghan-releases/releases">
+              Tengri Desk <span>下载与更新</span>
+            </a>
+            <a href="https://65tiankehan.github.io/tengri-novel/">
+              tengri·novel <span>项目页</span>
+            </a>
+            <a href="https://65tiankehan.github.io/Phoenix-DRX/">
+              Phoenix-DRX <span>项目页</span>
+            </a>
+            <a href="https://65tiankehan.github.io/iletter/">
+              ILetter <span>项目页</span>
+            </a>
+            <a href="https://github.com/65tiankehan/tengriqaServer-Case">
+              片源服务器模板 <span>tengriqaServer-Case</span>
+            </a>
+            <a href="https://github.com/65tiankehan/tengriqaghan-Opendata/wiki">
+              说明文档 <span>Wiki</span>
+            </a>
+          </nav>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer__inner">
+        <span>© 2026 花季-微念</span>
+        <span>
+          托管于 GitHub Pages · 设计令牌来自
+          <a href="https://github.com/seunghan91/ios26-design-system">iOS 26 Design System</a>（MIT）
+        </span>
+      </div>
+    </footer>
+
+    <script src="assets/site.js" defer></script>
+  </body>
+</html>
