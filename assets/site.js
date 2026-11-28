@@ -72,6 +72,25 @@
     reveals.forEach(function (el) {
       revealObserver.observe(el);
     });
+
+    // 兜底：个别浏览器在超长视口或排版抖动时可能漏掉首屏回调，
+    // 加载后统一扫一遍已在视口内的块，避免内容一直停在透明状态。
+    function sweepVisible() {
+      var limit = window.innerHeight;
+      reveals.forEach(function (el) {
+        if (el.classList.contains('is-in')) return;
+        var rect = el.getBoundingClientRect();
+        if (rect.top < limit && rect.bottom > 0) {
+          el.classList.add('is-in');
+          revealObserver.unobserve(el);
+        }
+      });
+    }
+
+    window.addEventListener('load', function () {
+      setTimeout(sweepVisible, 600);
+    });
+    window.addEventListener('resize', sweepVisible);
   }
 
   // 导航高亮：滚动到哪个区块就点亮哪个
